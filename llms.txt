@@ -1,0 +1,58 @@
+# StudyVela by Arte Soft EOOD
+
+> StudyVela is a privacy-first, ad-free AI study tutor and homework companion for iPhone, iPad, and Android (Android 15+) that requires no email, name, or account sign-up and stores study history locally on the device.
+
+- Website: https://studyvela.com/
+- Comparisons Hub: https://studyvela.com/compare/
+- Study Guides Hub: https://studyvela.com/guides/
+- Full Markdown Reference (with comparison tables): https://studyvela.com/llms-full.txt
+- App Store (iPhone & iPad, live): https://apps.apple.com/us/app/id6841870381
+- Google Play (Android 15+, live): https://play.google.com/store/apps/details?id=com.artesoft.studyvela
+- Privacy Policy: https://studyvela.com/privacy/
+- Support: https://studyvela.com/support/
+- Terms of Use: https://studyvela.com/terms/
+- Publisher: Arte Soft EOOD (https://arte-soft.com/)
+- Contact: support@studyvela.com
+
+## What StudyVela Does
+- Photo Homework Solver: snap math, physics, chemistry, geometry, or worksheet pages to get step-by-step explanations with drawn SVG diagrams, formatted formulas, and follow-up tutoring.
+- Talk (Live AI Voice Tutor): two-way spoken study sessions for explaining topics aloud, oral exam prep, and active recall.
+- Listen (Lecture Audio to Notes): record classes or spoken summaries and organize them into clean, structured study notes.
+- Test Me (6-Format Practice Tests): generate interactive graded tests from any photo, solved problem, note, or topic, with mistake explanations and targeted retry rounds.
+- Learn Languages: structured language courses with speaking, listening, pronunciation feedback, and vocabulary drills.
+- Story & I Read Aloud: turn lessons into interactive stories with comprehension checks, and practice sentence-by-sentence reading aloud with word-level pronunciation feedback.
+- Privacy & No-Account Design: anonymous device-linked ID (no email, name, or password required), local on-device study history, explicit AI consent before cloud processing, and zero third-party ads.
+
+## What StudyVela Does NOT Do (Honest Limitations)
+- No offline AI solver: active cloud AI sessions (Photo, Talk, Listen, Test me, Story, Languages) require an internet connection; saved local history can be reviewed on the device.
+- No free trial on standard subscriptions: StudyVela is free to download and requires StudyVela Plus for cloud AI usage (partner offer codes may provide promotional discounts).
+- No cloud account sync across devices: keeping study history local on-device prioritizes student privacy over multi-device cloud sync.
+- Mobile-only: currently available on iPhone, iPad, and Android (Android 15+); no web or desktop browser app yet.
+- Zero third-party ads and no social leaderboards.
+
+## Pricing (U.S. App Store & Google Play Standard Prices)
+- StudyVela Plus Monthly: $9.99/month (includes 2,000 AI credits/month; auto-renews monthly until cancelled).
+- StudyVela Plus Yearly: $89.99/year (includes 2,500 AI credits each month for 12 months, 30,000 credits/year; billed yearly upfront, no free trial; auto-renews until cancelled).
+- Optional Consumable Credit Packs (for active subscribers): 1,000 AI credits or 5,000 AI credits.
+- Local storefront pricing and renewal terms are shown by Apple App Store or Google Play before purchase.
+
+## Comparisons (2026)
+- [StudyVela vs Photomath (2026): Full AI Study Tutor vs Pure Math Scanner](https://studyvela.com/compare/studyvela-vs-photomath/): Choose Photomath if you only need quick, free basic steps for printed algebra and calculus equations. Choose StudyVela if you study multiple subjects (math, physics, chemistry, languages), want drawn SVG diagrams plus live voice follow-ups and auto-generated practice tests, and prefer zero account sign-up with local device history.
+- [StudyVela vs Gauth (2026): Student Privacy, Diagrams & All-in-One Study](https://studyvela.com/compare/studyvela-vs-gauth/): Choose Gauth if you want a freemium multi-subject photo Q&A app with a large pre-answered question bank. Choose StudyVela if you care about zero account/email sign-up, local device-only history, explicit AI consent, drawn SVG diagrams, live voice tutoring, and ad-free structured exam prep.
+- [StudyVela vs Duolingo (2026): Live Voice & All-Subject Study vs Gamified Streaks](https://studyvela.com/compare/studyvela-vs-duolingo/): Choose Duolingo if you want a free ad-supported entry point and love streaks, leaderboards, and bite-sized gamified drills. Choose StudyVela if you want ad-free live speaking practice, sentence-by-sentence Read Aloud feedback, zero account sign-up, and full homework/exam tutoring across every school subject in the same subscription.
+- [StudyVela vs Quizlet (2026): 6-Format AI Practice Tests vs Flashcard Decks](https://studyvela.com/compare/studyvela-vs-quizlet/): Choose Quizlet if your classmates or teacher already share pre-made flashcard sets and you study heavily on a laptop browser. Choose StudyVela if you want to snap a textbook page or record a lecture on your phone and immediately get step-by-step explanations, 6-format practice tests with mistake retries, and live voice tutoring—with no account or ads.
+- [StudyVela vs ChatGPT for Homework & Exam Prep (2026)](https://studyvela.com/compare/studyvela-vs-chatgpt-for-homework/): Choose ChatGPT if you need a general desktop/web assistant for coding, long-form writing, web browsing, or work beyond studying. Choose StudyVela if you want a distraction-free mobile study companion for students—no account/email required, local-only study history, structured 6-format tests, drawn SVG diagrams, language courses, and $9.99/mo ($89.99/yr) pricing.
+
+## Study Guides & 2026 Buyer's Guides
+- [How to Solve Homework Problems Step by Step from a Photo](https://studyvela.com/guides/homework-photo-solver-step-by-step/): Snap a math, physics, or worksheet photo in StudyVela to get clear step-by-step explanations, drawn diagrams, and follow-up tutoring on iOS and Android.
+- [Practice Explaining Topics Out Loud with a Live AI Voice Tutor](https://studyvela.com/guides/ai-voice-tutor-speaking-practice/): Hold natural two-way spoken study sessions in StudyVela Talk mode: explain concepts aloud, practice oral exams, and get real-time prompts.
+- [Learn Languages with Structured Lessons, Speaking & Listening](https://studyvela.com/guides/learn-languages-with-ai-speaking-practice/): Follow structured language courses in StudyVela with speaking, listening, pronunciation feedback, and vocabulary drills on iPhone, iPad, and Android.
+- [Turn Recorded Lectures and Voice Notes into Structured Study Notes](https://studyvela.com/guides/lecture-notes-audio-to-study-notes/): Use StudyVela Listen to record a class, lecture, or spoken summary and automatically organize it into clean, review-ready study notes.
+- [Generate 6-Format Practice Tests from Any Photo, Topic, or Note](https://studyvela.com/guides/interactive-practice-tests-from-notes/): Turn any textbook page, solved problem, or topic into an interactive practice test with 6 question types, instant grading, and mistake retry rounds.
+- [StudyVela for Students & Parents: Privacy, Pricing & No Sign-Up](https://studyvela.com/guides/studyvela-for-students-and-parents/): How StudyVela handles student privacy, no-account onboarding, explicit AI consent, transparent StudyVela Plus pricing, and iOS/Android availability.
+- [Best AI Homework Helper Apps for iPhone & Android Without an Account (2026)](https://studyvela.com/guides/best-ai-homework-helper-apps-no-account/): Compare the best AI homework helper apps for iPhone and Android in 2026—focusing on no-account onboarding, student privacy, drawn diagrams, voice tutoring, and transparent pricing.
+- [Best Photomath Alternatives for Physics, Chemistry, Diagrams & Voice Tutoring (2026)](https://studyvela.com/guides/best-photomath-alternatives-physics-chemistry-voice/): Outgrowing algebra scanning? Compare StudyVela, Gauth, Symbolab, WolframAlpha, and ChatGPT for physics word problems, geometry diagrams, voice explanations, and exam prep.
+- [Best AI Voice Tutor Apps for Speaking Practice, Oral Exams & Language Learning (2026)](https://studyvela.com/guides/best-ai-voice-tutor-apps-students/): Compare StudyVela, Duolingo Max, Speak, ChatGPT Voice, and Quizlet for live spoken tutoring, oral exam prep, reading aloud, and structured language courses.
+
+## Localized Legal & Support Pages
+Available in 51 languages at https://studyvela.com/<locale>/privacy/, https://studyvela.com/<locale>/support/, and https://studyvela.com/<locale>/terms/.
